@@ -1,0 +1,144 @@
+{
+  "START": {
+    "inputs": [],
+    "outputs": [
+      [
+        "Active",
+        "New",
+        "Resolved"
+      ]
+    ]
+  },
+  "Resolved": {
+    "inputs": [
+      [
+        "Active",
+        "Awaiting Evidence",
+        "Awaiting Problem",
+        "Awaiting User Info",
+        "Awaiting Vendor",
+        "New",
+        "Reassigned",
+        "START"
+      ]
+    ],
+    "outputs": [
+      [
+        "Closed"
+      ]
+    ]
+  },
+  "Closed": {
+    "inputs": [
+      [
+        "Resolved"
+      ]
+    ],
+    "outputs": [
+      [
+        "END"
+      ]
+    ]
+  },
+  "New": {
+    "inputs": [
+      [
+        "START"
+      ]
+    ],
+    "outputs": [
+      [
+        "Active",
+        "Awaiting Evidence",
+        "Awaiting Problem",
+        "Awaiting User Info",
+        "Reassigned",
+        "Resolved"
+      ]
+    ]
+  },
+  "Active": {
+    "inputs": [
+      [
+        "New",
+        "START"
+      ]
+    ],
+    "outputs": [
+      [
+        "Resolved"
+      ]
+    ]
+  },
+  "Reassigned": {
+    "inputs": [
+      [
+        "New",
+        "Reassigned"
+      ]
+    ],
+    "outputs": [
+      [
+        "Reassigned",
+        "Resolved"
+      ]
+    ]
+  },
+  "Awaiting User Info": {
+    "inputs": [
+      [
+        "New"
+      ]
+    ],
+    "outputs": [
+      [
+        "Awaiting Vendor",
+        "Resolved"
+      ]
+    ]
+  },
+  "Awaiting Problem": {
+    "inputs": [
+      [
+        "New"
+      ]
+    ],
+    "outputs": [
+      [
+        "Resolved"
+      ]
+    ]
+  },
+  "Awaiting Vendor": {
+    "inputs": [
+      [
+        "Awaiting User Info"
+      ]
+    ],
+    "outputs": [
+      [
+        "Resolved"
+      ]
+    ]
+  },
+  "Awaiting Evidence": {
+    "inputs": [
+      [
+        "New"
+      ]
+    ],
+    "outputs": [
+      [
+        "Resolved"
+      ]
+    ]
+  },
+  "END": {
+    "inputs": [
+      [
+        "Closed"
+      ]
+    ],
+    "outputs": []
+  }
+}

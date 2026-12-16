@@ -1,0 +1,16 @@
+# 환경·비밀 정보
+.env
+*.key
+*_key.json
+# 파이썬·주피터
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.venv/
+venv/
+
+# 원본·중간 데이터 (용량)
+data/*.csv
+data/*.gz
+outputs/event_log.csv
+outputs/case_table.csv

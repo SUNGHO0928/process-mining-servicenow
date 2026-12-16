@@ -1,0 +1,7 @@
+numpy
+pandas>=2.0
+matplotlib>=3.7
+networkx>=3.2
+notebook          # 주피터 노트북 실행용 (jupyter lab 을 써도 됨)
+# (선택) 06_validate_with_pm4py.ipynb 를 실행할 때만 필요
+# pm4py

@@ -1,0 +1,144 @@
+{
+  "Active": {
+    "inputs": [
+      [
+        "Awaiting User Info",
+        "New",
+        "Reassigned",
+        "START"
+      ]
+    ],
+    "outputs": [
+      [
+        "Awaiting Problem",
+        "Awaiting User Info",
+        "Awaiting Vendor",
+        "Reassigned",
+        "Resolved"
+      ]
+    ]
+  },
+  "Awaiting Problem": {
+    "inputs": [
+      [
+        "Active"
+      ]
+    ],
+    "outputs": [
+      [
+        "Resolved"
+      ]
+    ]
+  },
+  "Awaiting User Info": {
+    "inputs": [
+      [
+        "Active",
+        "New",
+        "Reassigned",
+        "START"
+      ]
+    ],
+    "outputs": [
+      [
+        "Active",
+        "Reassigned",
+        "Resolved"
+      ]
+    ]
+  },
+  "Awaiting Vendor": {
+    "inputs": [
+      [
+        "Active"
+      ]
+    ],
+    "outputs": [
+      [
+        "Resolved"
+      ]
+    ]
+  },
+  "Closed": {
+    "inputs": [
+      [
+        "Resolved"
+      ]
+    ],
+    "outputs": [
+      [
+        "END"
+      ]
+    ]
+  },
+  "END": {
+    "inputs": [
+      [
+        "Closed"
+      ]
+    ],
+    "outputs": []
+  },
+  "New": {
+    "inputs": [
+      [
+        "START"
+      ]
+    ],
+    "outputs": [
+      [
+        "Active",
+        "Awaiting User Info",
+        "Reassigned",
+        "Resolved"
+      ]
+    ]
+  },
+  "Reassigned": {
+    "inputs": [
+      [
+        "Active",
+        "Awaiting User Info",
+        "New",
+        "Reassigned"
+      ]
+    ],
+    "outputs": [
+      [
+        "Active",
+        "Awaiting User Info",
+        "Reassigned",
+        "Resolved"
+      ]
+    ]
+  },
+  "Resolved": {
+    "inputs": [
+      [
+        "Active",
+        "Awaiting Problem",
+        "Awaiting User Info",
+        "Awaiting Vendor",
+        "New",
+        "Reassigned",
+        "START"
+      ]
+    ],
+    "outputs": [
+      [
+        "Closed"
+      ]
+    ]
+  },
+  "START": {
+    "inputs": [],
+    "outputs": [
+      [
+        "Active",
+        "Awaiting User Info",
+        "New",
+        "Resolved"
+      ]
+    ]
+  }
+}
